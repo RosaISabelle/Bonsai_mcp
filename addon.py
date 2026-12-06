@@ -35,7 +35,7 @@ IfcStore = _LazyIfcStore()
 
 bl_info = {
     "name": "Bonsai MCP",
-    "author": "JotaDeRodriguez",
+    "author": "JotaDeRodriguez, Carlos Dias",
     "version": (0, 5),
     "blender": (3, 0, 0),
     "location": "View3D > Sidebar > Bonsai MCP",

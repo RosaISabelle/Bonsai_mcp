@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "Bonsai-mcp": {
+      "command": "uv",
+      "args": [
+        "--directory",
+        "C:\\Users\\SEU_USUARIO\\Bonsai_mcp",
+        "run",
+        "tools.py"
+      ]
+    }
+  }
+}

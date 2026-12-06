@@ -1,7 +1,7 @@
 [project]
 name = "Bonsai_mcp"
 version = "0.1.0"
-description = "A minimal MCP Server to illusrate the interaction between Bonsai BIM (Blender) and Claude."
+description = "MCP server connecting Claude to Bonsai BIM (Blender) for IFC models. Fork of JotaDeRodriguez/Bonsai_mcp."
 readme = "README.md"
 requires-python = ">=3.10"
 dependencies = [
@@ -10,9 +10,11 @@ dependencies = [
     "pillow>=11.3.0",
 ]
 authors = [
-    {name = "JotaDeRodriguez"}
+    {name = "JotaDeRodriguez"},
+    {name = "Carlos Dias"}
 ]
 license = {text = "MIT"}
 [project.urls]
-"Homepage" = "https://github.com/JotaDeRodriguez/Bonsai_mcp"
-"Bug Tracker" = "https://github.com/JotaDeRodriguez/Bonsai_mcp/issues"
+"Homepage" = "https://github.com/c4rlosdias/Bonsai_mcp"
+"Upstream" = "https://github.com/JotaDeRodriguez/Bonsai_mcp"
+"Bug Tracker" = "https://github.com/c4rlosdias/Bonsai_mcp/issues"
