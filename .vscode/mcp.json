@@ -2,10 +2,14 @@
   "servers": {
     "bonsai-mcp": {
       "type": "stdio",
-      "command": "${workspaceFolder}\\.venv\\Scripts\\python.exe",
+      "command": "uv",
       "args": [
+        "run",
+        "--directory",
+        "${workspaceFolder}",
+        "python",
         "-u",
-        "${workspaceFolder}\\tools.py"
+        "tools.py"
       ]
     }
   }
